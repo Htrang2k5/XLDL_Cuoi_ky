@@ -1,0 +1,327 @@
+MNIST Classification
+Training and Testing on CPU.
+Underflow mode: 0
+Quire mode: 1
+PositOptimizer<12, 2>
+PositForward<8, 2>
+PositBackward<8, 2>
+PositGradient<8, 2>
+PositLoss<10, 2>
+Save path: ../runs/mnist_t5_o12_l10/
+Saved to: ../runs/mnist_t5_o12_l10/model_epoch_0_posit.dat
+
+Posit
+Test set: Loss: 2.3178 | Accuracy: [  828/10000] 0.0828
+
+Running...
+Train Epoch: 0.034/10 Data:  2048/60000 Loss: 2.2715
+Train Epoch: 0.068/10 Data:  4096/60000 Loss: 1.2669
+Train Epoch: 0.102/10 Data:  6144/60000 Loss: 0.4956
+Train Epoch: 0.137/10 Data:  8192/60000 Loss: 0.2285
+Train Epoch: 0.171/10 Data: 10240/60000 Loss: 0.1758
+Train Epoch: 0.205/10 Data: 12288/60000 Loss: 0.0814
+Train Epoch: 0.239/10 Data: 14336/60000 Loss: 0.1687
+Train Epoch: 0.273/10 Data: 16384/60000 Loss: 0.0801
+Train Epoch: 0.307/10 Data: 18432/60000 Loss: 0.1008
+Train Epoch: 0.341/10 Data: 20480/60000 Loss: 0.1224
+Train Epoch: 0.375/10 Data: 22528/60000 Loss: 0.1417
+Train Epoch: 0.410/10 Data: 24576/60000 Loss: 0.0434
+Train Epoch: 0.444/10 Data: 26624/60000 Loss: 0.0927
+Train Epoch: 0.478/10 Data: 28672/60000 Loss: 0.0536
+Train Epoch: 0.512/10 Data: 30720/60000 Loss: 0.1602
+Train Epoch: 0.546/10 Data: 32768/60000 Loss: 0.0698
+Train Epoch: 0.580/10 Data: 34816/60000 Loss: 0.0433
+Train Epoch: 0.614/10 Data: 36864/60000 Loss: 0.1175
+Train Epoch: 0.649/10 Data: 38912/60000 Loss: 0.0813
+Train Epoch: 0.683/10 Data: 40960/60000 Loss: 0.1864
+Train Epoch: 0.717/10 Data: 43008/60000 Loss: 0.1544
+Train Epoch: 0.751/10 Data: 45056/60000 Loss: 0.1034
+Train Epoch: 0.785/10 Data: 47104/60000 Loss: 0.0677
+Train Epoch: 0.819/10 Data: 49152/60000 Loss: 0.0557
+Train Epoch: 0.853/10 Data: 51200/60000 Loss: 0.0308
+Train Epoch: 0.887/10 Data: 53248/60000 Loss: 0.0858
+Train Epoch: 0.922/10 Data: 55296/60000 Loss: 0.0318
+Train Epoch: 0.956/10 Data: 57344/60000 Loss: 0.0302
+Train Epoch: 0.990/10 Data: 59392/60000 Loss: 0.0830
+Test set: Loss: 0.0661 | Accuracy: [ 9771/10000] 0.9771
+Saved to: ../runs/mnist_t5_o12_l10/model_epoch_1_posit.dat
+Train Epoch: 1.034/10 Data:  2048/60000 Loss: 0.0779
+Train Epoch: 1.068/10 Data:  4096/60000 Loss: 0.0415
+Train Epoch: 1.102/10 Data:  6144/60000 Loss: 0.0135
+Train Epoch: 1.137/10 Data:  8192/60000 Loss: 0.0259
+Train Epoch: 1.171/10 Data: 10240/60000 Loss: 0.0232
+Train Epoch: 1.205/10 Data: 12288/60000 Loss: 0.0262
+Train Epoch: 1.239/10 Data: 14336/60000 Loss: 0.0810
+Train Epoch: 1.273/10 Data: 16384/60000 Loss: 0.0056
+Train Epoch: 1.307/10 Data: 18432/60000 Loss: 0.0251
+Train Epoch: 1.341/10 Data: 20480/60000 Loss: 0.1202
+Train Epoch: 1.375/10 Data: 22528/60000 Loss: 0.0214
+Train Epoch: 1.410/10 Data: 24576/60000 Loss: 0.0493
+Train Epoch: 1.444/10 Data: 26624/60000 Loss: 0.0316
+Train Epoch: 1.478/10 Data: 28672/60000 Loss: 0.0154
+Train Epoch: 1.512/10 Data: 30720/60000 Loss: 0.0277
+Train Epoch: 1.546/10 Data: 32768/60000 Loss: 0.1333
+Train Epoch: 1.580/10 Data: 34816/60000 Loss: 0.0340
+Train Epoch: 1.614/10 Data: 36864/60000 Loss: 0.0703
+Train Epoch: 1.649/10 Data: 38912/60000 Loss: 0.1032
+Train Epoch: 1.683/10 Data: 40960/60000 Loss: 0.1530
+Train Epoch: 1.717/10 Data: 43008/60000 Loss: 0.0356
+Train Epoch: 1.751/10 Data: 45056/60000 Loss: 0.0284
+Train Epoch: 1.785/10 Data: 47104/60000 Loss: 0.0019
+Train Epoch: 1.819/10 Data: 49152/60000 Loss: 0.0099
+Train Epoch: 1.853/10 Data: 51200/60000 Loss: 0.0092
+Train Epoch: 1.887/10 Data: 53248/60000 Loss: 0.0470
+Train Epoch: 1.922/10 Data: 55296/60000 Loss: 0.0249
+Train Epoch: 1.956/10 Data: 57344/60000 Loss: 0.1109
+Train Epoch: 1.990/10 Data: 59392/60000 Loss: 0.0077
+Test set: Loss: 0.0443 | Accuracy: [ 9847/10000] 0.9847
+Saved to: ../runs/mnist_t5_o12_l10/model_epoch_2_posit.dat
+Train Epoch: 2.034/10 Data:  2048/60000 Loss: 0.0107
+Train Epoch: 2.068/10 Data:  4096/60000 Loss: 0.0873
+Train Epoch: 2.102/10 Data:  6144/60000 Loss: 0.0528
+Train Epoch: 2.137/10 Data:  8192/60000 Loss: 0.0821
+Train Epoch: 2.171/10 Data: 10240/60000 Loss: 0.0884
+Train Epoch: 2.205/10 Data: 12288/60000 Loss: 0.0722
+Train Epoch: 2.239/10 Data: 14336/60000 Loss: 0.0122
+Train Epoch: 2.273/10 Data: 16384/60000 Loss: 0.0169
+Train Epoch: 2.307/10 Data: 18432/60000 Loss: 0.0148
+Train Epoch: 2.341/10 Data: 20480/60000 Loss: 0.0789
+Train Epoch: 2.375/10 Data: 22528/60000 Loss: 0.0218
+Train Epoch: 2.410/10 Data: 24576/60000 Loss: 0.0197
+Train Epoch: 2.444/10 Data: 26624/60000 Loss: 0.0385
+Train Epoch: 2.478/10 Data: 28672/60000 Loss: 0.0204
+Train Epoch: 2.512/10 Data: 30720/60000 Loss: 0.0285
+Train Epoch: 2.546/10 Data: 32768/60000 Loss: 0.0741
+Train Epoch: 2.580/10 Data: 34816/60000 Loss: 0.0889
+Train Epoch: 2.614/10 Data: 36864/60000 Loss: 0.0038
+Train Epoch: 2.649/10 Data: 38912/60000 Loss: 0.0426
+Train Epoch: 2.683/10 Data: 40960/60000 Loss: 0.0056
+Train Epoch: 2.717/10 Data: 43008/60000 Loss: 0.0461
+Train Epoch: 2.751/10 Data: 45056/60000 Loss: 0.0688
+Train Epoch: 2.785/10 Data: 47104/60000 Loss: 0.2067
+Train Epoch: 2.819/10 Data: 49152/60000 Loss: 0.0218
+Train Epoch: 2.853/10 Data: 51200/60000 Loss: 0.0952
+Train Epoch: 2.887/10 Data: 53248/60000 Loss: 0.0296
+Train Epoch: 2.922/10 Data: 55296/60000 Loss: 0.0345
+Train Epoch: 2.956/10 Data: 57344/60000 Loss: 0.0193
+Train Epoch: 2.990/10 Data: 59392/60000 Loss: 0.0038
+Test set: Loss: 0.0403 | Accuracy: [ 9860/10000] 0.9860
+Saved to: ../runs/mnist_t5_o12_l10/model_epoch_3_posit.dat
+Train Epoch: 3.034/10 Data:  2048/60000 Loss: 0.0640
+Train Epoch: 3.068/10 Data:  4096/60000 Loss: 0.0034
+Train Epoch: 3.102/10 Data:  6144/60000 Loss: 0.0038
+Train Epoch: 3.137/10 Data:  8192/60000 Loss: 0.0157
+Train Epoch: 3.171/10 Data: 10240/60000 Loss: 0.0103
+Train Epoch: 3.205/10 Data: 12288/60000 Loss: 0.0066
+Train Epoch: 3.239/10 Data: 14336/60000 Loss: 0.0618
+Train Epoch: 3.273/10 Data: 16384/60000 Loss: 0.0077
+Train Epoch: 3.307/10 Data: 18432/60000 Loss: 0.0177
+Train Epoch: 3.341/10 Data: 20480/60000 Loss: 0.0475
+Train Epoch: 3.375/10 Data: 22528/60000 Loss: 0.0014
+Train Epoch: 3.410/10 Data: 24576/60000 Loss: 0.0577
+Train Epoch: 3.444/10 Data: 26624/60000 Loss: 0.0010
+Train Epoch: 3.478/10 Data: 28672/60000 Loss: 0.1307
+Train Epoch: 3.512/10 Data: 30720/60000 Loss: 0.1413
+Train Epoch: 3.546/10 Data: 32768/60000 Loss: 0.0049
+Train Epoch: 3.580/10 Data: 34816/60000 Loss: 0.0256
+Train Epoch: 3.614/10 Data: 36864/60000 Loss: 0.1005
+Train Epoch: 3.649/10 Data: 38912/60000 Loss: 0.0835
+Train Epoch: 3.683/10 Data: 40960/60000 Loss: 0.1073
+Train Epoch: 3.717/10 Data: 43008/60000 Loss: 0.0078
+Train Epoch: 3.751/10 Data: 45056/60000 Loss: 0.0981
+Train Epoch: 3.785/10 Data: 47104/60000 Loss: 0.0335
+Train Epoch: 3.819/10 Data: 49152/60000 Loss: 0.0115
+Train Epoch: 3.853/10 Data: 51200/60000 Loss: 0.0050
+Train Epoch: 3.887/10 Data: 53248/60000 Loss: 0.0005
+Train Epoch: 3.922/10 Data: 55296/60000 Loss: 0.0566
+Train Epoch: 3.956/10 Data: 57344/60000 Loss: 0.0346
+Train Epoch: 3.990/10 Data: 59392/60000 Loss: 0.0181
+Test set: Loss: 0.0394 | Accuracy: [ 9879/10000] 0.9879
+Saved to: ../runs/mnist_t5_o12_l10/model_epoch_4_posit.dat
+Train Epoch: 4.034/10 Data:  2048/60000 Loss: 0.0337
+Train Epoch: 4.068/10 Data:  4096/60000 Loss: 0.0037
+Train Epoch: 4.102/10 Data:  6144/60000 Loss: 0.0019
+Train Epoch: 4.137/10 Data:  8192/60000 Loss: 0.0074
+Train Epoch: 4.171/10 Data: 10240/60000 Loss: 0.0211
+Train Epoch: 4.205/10 Data: 12288/60000 Loss: 0.0139
+Train Epoch: 4.239/10 Data: 14336/60000 Loss: 0.0037
+Train Epoch: 4.273/10 Data: 16384/60000 Loss: 0.0047
+Train Epoch: 4.307/10 Data: 18432/60000 Loss: 0.0255
+Train Epoch: 4.341/10 Data: 20480/60000 Loss: 0.0127
+Train Epoch: 4.375/10 Data: 22528/60000 Loss: 0.0037
+Train Epoch: 4.410/10 Data: 24576/60000 Loss: 0.0754
+Train Epoch: 4.444/10 Data: 26624/60000 Loss: 0.0227
+Train Epoch: 4.478/10 Data: 28672/60000 Loss: 0.0404
+Train Epoch: 4.512/10 Data: 30720/60000 Loss: 0.0037
+Train Epoch: 4.546/10 Data: 32768/60000 Loss: 0.0084
+Train Epoch: 4.580/10 Data: 34816/60000 Loss: 0.0118
+Train Epoch: 4.614/10 Data: 36864/60000 Loss: 0.0327
+Train Epoch: 4.649/10 Data: 38912/60000 Loss: 0.0028
+Train Epoch: 4.683/10 Data: 40960/60000 Loss: 0.0112
+Train Epoch: 4.717/10 Data: 43008/60000 Loss: 0.0029
+Train Epoch: 4.751/10 Data: 45056/60000 Loss: 0.0407
+Train Epoch: 4.785/10 Data: 47104/60000 Loss: 0.1031
+Train Epoch: 4.819/10 Data: 49152/60000 Loss: 0.0054
+Train Epoch: 4.853/10 Data: 51200/60000 Loss: 0.0024
+Train Epoch: 4.887/10 Data: 53248/60000 Loss: 0.0109
+Train Epoch: 4.922/10 Data: 55296/60000 Loss: 0.0037
+Train Epoch: 4.956/10 Data: 57344/60000 Loss: 0.0043
+Train Epoch: 4.990/10 Data: 59392/60000 Loss: 0.0023
+Test set: Loss: 0.0309 | Accuracy: [ 9896/10000] 0.9896
+Saved to: ../runs/mnist_t5_o12_l10/model_epoch_5_posit.dat
+Train Epoch: 5.034/10 Data:  2048/60000 Loss: 0.0220
+Train Epoch: 5.068/10 Data:  4096/60000 Loss: 0.0059
+Train Epoch: 5.102/10 Data:  6144/60000 Loss: 0.0977
+Train Epoch: 5.137/10 Data:  8192/60000 Loss: 0.0041
+Train Epoch: 5.171/10 Data: 10240/60000 Loss: 0.0092
+Train Epoch: 5.205/10 Data: 12288/60000 Loss: 0.0005
+Train Epoch: 5.239/10 Data: 14336/60000 Loss: 0.0028
+Train Epoch: 5.273/10 Data: 16384/60000 Loss: 0.0034
+Train Epoch: 5.307/10 Data: 18432/60000 Loss: 0.0122
+Train Epoch: 5.341/10 Data: 20480/60000 Loss: 0.0009
+Train Epoch: 5.375/10 Data: 22528/60000 Loss: 0.0023
+Train Epoch: 5.410/10 Data: 24576/60000 Loss: 0.0278
+Train Epoch: 5.444/10 Data: 26624/60000 Loss: 0.0464
+Train Epoch: 5.478/10 Data: 28672/60000 Loss: 0.0104
+Train Epoch: 5.512/10 Data: 30720/60000 Loss: 0.0059
+Train Epoch: 5.546/10 Data: 32768/60000 Loss: 0.0332
+Train Epoch: 5.580/10 Data: 34816/60000 Loss: 0.0033
+Train Epoch: 5.614/10 Data: 36864/60000 Loss: 0.0042
+Train Epoch: 5.649/10 Data: 38912/60000 Loss: 0.0103
+Train Epoch: 5.683/10 Data: 40960/60000 Loss: 0.0109
+Train Epoch: 5.717/10 Data: 43008/60000 Loss: 0.0205
+Train Epoch: 5.751/10 Data: 45056/60000 Loss: 0.0153
+Train Epoch: 5.785/10 Data: 47104/60000 Loss: 0.0042
+Train Epoch: 5.819/10 Data: 49152/60000 Loss: 0.0171
+Train Epoch: 5.853/10 Data: 51200/60000 Loss: 0.0225
+Train Epoch: 5.887/10 Data: 53248/60000 Loss: 0.0064
+Train Epoch: 5.922/10 Data: 55296/60000 Loss: 0.0137
+Train Epoch: 5.956/10 Data: 57344/60000 Loss: 0.0088
+Train Epoch: 5.990/10 Data: 59392/60000 Loss: 0.0050
+Test set: Loss: 0.0330 | Accuracy: [ 9887/10000] 0.9887
+Saved to: ../runs/mnist_t5_o12_l10/model_epoch_6_posit.dat
+Train Epoch: 6.034/10 Data:  2048/60000 Loss: 0.0000
+Train Epoch: 6.068/10 Data:  4096/60000 Loss: 0.0206
+Train Epoch: 6.102/10 Data:  6144/60000 Loss: 0.0246
+Train Epoch: 6.137/10 Data:  8192/60000 Loss: 0.0146
+Train Epoch: 6.171/10 Data: 10240/60000 Loss: 0.0014
+Train Epoch: 6.205/10 Data: 12288/60000 Loss: 0.0173
+Train Epoch: 6.239/10 Data: 14336/60000 Loss: 0.0130
+Train Epoch: 6.273/10 Data: 16384/60000 Loss: 0.0014
+Train Epoch: 6.307/10 Data: 18432/60000 Loss: 0.0014
+Train Epoch: 6.341/10 Data: 20480/60000 Loss: 0.0229
+Train Epoch: 6.375/10 Data: 22528/60000 Loss: 0.0029
+Train Epoch: 6.410/10 Data: 24576/60000 Loss: 0.0085
+Train Epoch: 6.444/10 Data: 26624/60000 Loss: 0.0031
+Train Epoch: 6.478/10 Data: 28672/60000 Loss: 0.0037
+Train Epoch: 6.512/10 Data: 30720/60000 Loss: 0.0045
+Train Epoch: 6.546/10 Data: 32768/60000 Loss: 0.0029
+Train Epoch: 6.580/10 Data: 34816/60000 Loss: 0.0226
+Train Epoch: 6.614/10 Data: 36864/60000 Loss: 0.0068
+Train Epoch: 6.649/10 Data: 38912/60000 Loss: 0.0019
+Train Epoch: 6.683/10 Data: 40960/60000 Loss: 0.0688
+Train Epoch: 6.717/10 Data: 43008/60000 Loss: 0.0087
+Train Epoch: 6.751/10 Data: 45056/60000 Loss: 0.0162
+Train Epoch: 6.785/10 Data: 47104/60000 Loss: 0.0211
+Train Epoch: 6.819/10 Data: 49152/60000 Loss: 0.0090
+Train Epoch: 6.853/10 Data: 51200/60000 Loss: 0.0077
+Train Epoch: 6.887/10 Data: 53248/60000 Loss: 0.0059
+Train Epoch: 6.922/10 Data: 55296/60000 Loss: 0.0317
+Train Epoch: 6.956/10 Data: 57344/60000 Loss: 0.0390
+Train Epoch: 6.990/10 Data: 59392/60000 Loss: 0.0131
+Test set: Loss: 0.0278 | Accuracy: [ 9909/10000] 0.9909
+Saved to: ../runs/mnist_t5_o12_l10/model_epoch_7_posit.dat
+Train Epoch: 7.034/10 Data:  2048/60000 Loss: 0.0010
+Train Epoch: 7.068/10 Data:  4096/60000 Loss: 0.0317
+Train Epoch: 7.102/10 Data:  6144/60000 Loss: 0.0009
+Train Epoch: 7.137/10 Data:  8192/60000 Loss: 0.0038
+Train Epoch: 7.171/10 Data: 10240/60000 Loss: 0.0126
+Train Epoch: 7.205/10 Data: 12288/60000 Loss: 0.0109
+Train Epoch: 7.239/10 Data: 14336/60000 Loss: 0.0031
+Train Epoch: 7.273/10 Data: 16384/60000 Loss: 0.0113
+Train Epoch: 7.307/10 Data: 18432/60000 Loss: 0.0223
+Train Epoch: 7.341/10 Data: 20480/60000 Loss: 0.0024
+Train Epoch: 7.375/10 Data: 22528/60000 Loss: 0.0005
+Train Epoch: 7.410/10 Data: 24576/60000 Loss: 0.0142
+Train Epoch: 7.444/10 Data: 26624/60000 Loss: 0.0258
+Train Epoch: 7.478/10 Data: 28672/60000 Loss: 0.0142
+Train Epoch: 7.512/10 Data: 30720/60000 Loss: 0.0075
+Train Epoch: 7.546/10 Data: 32768/60000 Loss: 0.0023
+Train Epoch: 7.580/10 Data: 34816/60000 Loss: 0.0005
+Train Epoch: 7.614/10 Data: 36864/60000 Loss: 0.0309
+Train Epoch: 7.649/10 Data: 38912/60000 Loss: 0.0014
+Train Epoch: 7.683/10 Data: 40960/60000 Loss: 0.0269
+Train Epoch: 7.717/10 Data: 43008/60000 Loss: 0.0415
+Train Epoch: 7.751/10 Data: 45056/60000 Loss: 0.0106
+Train Epoch: 7.785/10 Data: 47104/60000 Loss: 0.0049
+Train Epoch: 7.819/10 Data: 49152/60000 Loss: 0.0111
+Train Epoch: 7.853/10 Data: 51200/60000 Loss: 0.0157
+Train Epoch: 7.887/10 Data: 53248/60000 Loss: 0.0046
+Train Epoch: 7.922/10 Data: 55296/60000 Loss: 0.0027
+Train Epoch: 7.956/10 Data: 57344/60000 Loss: 0.0068
+Train Epoch: 7.990/10 Data: 59392/60000 Loss: 0.0047
+Test set: Loss: 0.0308 | Accuracy: [ 9908/10000] 0.9908
+Saved to: ../runs/mnist_t5_o12_l10/model_epoch_8_posit.dat
+Train Epoch: 8.034/10 Data:  2048/60000 Loss: 0.0015
+Train Epoch: 8.068/10 Data:  4096/60000 Loss: 0.0029
+Train Epoch: 8.102/10 Data:  6144/60000 Loss: 0.0010
+Train Epoch: 8.137/10 Data:  8192/60000 Loss: 0.0010
+Train Epoch: 8.171/10 Data: 10240/60000 Loss: 0.0014
+Train Epoch: 8.205/10 Data: 12288/60000 Loss: 0.0000
+Train Epoch: 8.239/10 Data: 14336/60000 Loss: 0.0042
+Train Epoch: 8.273/10 Data: 16384/60000 Loss: 0.0024
+Train Epoch: 8.307/10 Data: 18432/60000 Loss: 0.0056
+Train Epoch: 8.341/10 Data: 20480/60000 Loss: 0.0098
+Train Epoch: 8.375/10 Data: 22528/60000 Loss: 0.0096
+Train Epoch: 8.410/10 Data: 24576/60000 Loss: 0.0108
+Train Epoch: 8.444/10 Data: 26624/60000 Loss: 0.0283
+Train Epoch: 8.478/10 Data: 28672/60000 Loss: 0.0082
+Train Epoch: 8.512/10 Data: 30720/60000 Loss: 0.0064
+Train Epoch: 8.546/10 Data: 32768/60000 Loss: 0.0090
+Train Epoch: 8.580/10 Data: 34816/60000 Loss: 0.0275
+Train Epoch: 8.614/10 Data: 36864/60000 Loss: 0.0034
+Train Epoch: 8.649/10 Data: 38912/60000 Loss: 0.0070
+Train Epoch: 8.683/10 Data: 40960/60000 Loss: 0.0061
+Train Epoch: 8.717/10 Data: 43008/60000 Loss: 0.0148
+Train Epoch: 8.751/10 Data: 45056/60000 Loss: 0.0057
+Train Epoch: 8.785/10 Data: 47104/60000 Loss: 0.0019
+Train Epoch: 8.819/10 Data: 49152/60000 Loss: 0.0020
+Train Epoch: 8.853/10 Data: 51200/60000 Loss: 0.0041
+Train Epoch: 8.887/10 Data: 53248/60000 Loss: 0.0019
+Train Epoch: 8.922/10 Data: 55296/60000 Loss: 0.0074
+Train Epoch: 8.956/10 Data: 57344/60000 Loss: 0.0033
+Train Epoch: 8.990/10 Data: 59392/60000 Loss: 0.0146
+Test set: Loss: 0.0266 | Accuracy: [ 9904/10000] 0.9904
+Saved to: ../runs/mnist_t5_o12_l10/model_epoch_9_posit.dat
+Train Epoch: 9.034/10 Data:  2048/60000 Loss: 0.0027
+Train Epoch: 9.068/10 Data:  4096/60000 Loss: 0.0034
+Train Epoch: 9.102/10 Data:  6144/60000 Loss: 0.0123
+Train Epoch: 9.137/10 Data:  8192/60000 Loss: 0.0024
+Train Epoch: 9.171/10 Data: 10240/60000 Loss: 0.0187
+Train Epoch: 9.205/10 Data: 12288/60000 Loss: 0.0015
+Train Epoch: 9.239/10 Data: 14336/60000 Loss: 0.0019
+Train Epoch: 9.273/10 Data: 16384/60000 Loss: 0.0010
+Train Epoch: 9.307/10 Data: 18432/60000 Loss: 0.0132
+Train Epoch: 9.341/10 Data: 20480/60000 Loss: 0.0041
+Train Epoch: 9.375/10 Data: 22528/60000 Loss: 0.0374
+Train Epoch: 9.410/10 Data: 24576/60000 Loss: 0.0050
+Train Epoch: 9.444/10 Data: 26624/60000 Loss: 0.0070
+Train Epoch: 9.478/10 Data: 28672/60000 Loss: 0.0010
+Train Epoch: 9.512/10 Data: 30720/60000 Loss: 0.0100
+Train Epoch: 9.546/10 Data: 32768/60000 Loss: 0.0095
+Train Epoch: 9.580/10 Data: 34816/60000 Loss: 0.0027
+Train Epoch: 9.614/10 Data: 36864/60000 Loss: 0.0092
+Train Epoch: 9.649/10 Data: 38912/60000 Loss: 0.0014
+Train Epoch: 9.683/10 Data: 40960/60000 Loss: 0.0164
+Train Epoch: 9.717/10 Data: 43008/60000 Loss: 0.0092
+Train Epoch: 9.751/10 Data: 45056/60000 Loss: 0.0042
+Train Epoch: 9.785/10 Data: 47104/60000 Loss: 0.0033
+Train Epoch: 9.819/10 Data: 49152/60000 Loss: 0.0082
+Train Epoch: 9.853/10 Data: 51200/60000 Loss: 0.0014
+Train Epoch: 9.887/10 Data: 53248/60000 Loss: 0.0019
+Train Epoch: 9.922/10 Data: 55296/60000 Loss: 0.0038
+Train Epoch: 9.956/10 Data: 57344/60000 Loss: 0.0176
+Train Epoch: 9.990/10 Data: 59392/60000 Loss: 0.0010
+Test set: Loss: 0.0255 | Accuracy: [ 9913/10000] 0.9913
+Saved to: ../runs/mnist_t5_o12_l10/model_epoch_10_posit.dat
+Finished!
